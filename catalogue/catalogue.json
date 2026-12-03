@@ -4,6 +4,15 @@
  "games": [
   {
    "category": "",
+   "image": "gta-v.jpg",
+   "price": null,
+   "size_bytes": 0,
+   "slug": "gta-v",
+   "title": "GTA V",
+   "year": null
+  },
+  {
+   "category": "",
    "image": "hitman-absolution-professional.jpg",
    "price": null,
    "size_bytes": 0,
@@ -13,14 +22,14 @@
   },
   {
    "category": "",
-   "image": "tom-clancy-s-future-soldier.jpg",
+   "image": "medal-of-honor.jpg",
    "price": null,
    "size_bytes": 0,
-   "slug": "tom-clancy-s-future-soldier",
-   "title": "tom clancy's future soldier",
+   "slug": "medal-of-honor",
+   "title": "Medal of Honor",
    "year": null
   }
  ],
  "note": "LES MEILLEUR",
- "published_at": "2026-12-02T21:13:07Z"
+ "published_at": "2026-12-03T23:24:23Z"
 }
